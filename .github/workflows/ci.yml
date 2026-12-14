@@ -30,7 +30,7 @@ jobs:
         run:
           python -m pip install --upgrade pip wheel
       - name: Lint with black
-        uses: psf/black@258e7dbf348bc23cb70b8cdf693481c04634ebcc  # 26.10.1
+        uses: psf/black@d90b523343f036139c25bec90a5f3cc13945b33f  # 26.12.0
         with:
           options: "--check --diff"
       - name: Install dependencies
