@@ -89,3 +89,12 @@ class HandleMultipleValueFieldTestCase(PatchDistributionsTestCase):
 
         self.assertEqual(LICENSE_UNKNOWN, _handle_multiple_value_field("LicenseFile", iter([])))
         self.assertEqual("path1", _handle_multiple_value_field("LicenseFile", iter(["path1", "path2"])))
+
+
+class CSVPrettyTableTestCase(PatchDistributionsTestCase):
+    def test_get_string(self) -> None:
+        format_csv_args = ["--format=csv"]
+        args = self.parser.parse_args(format_csv_args)
+        table = create_licenses_table(args)
+
+        self.assertIn('"Name","Version"\r\n', table.get_string())

@@ -62,7 +62,7 @@ class CreateOutputStringTestCase(CommandLineTestCase):
         args = self.parser.parse_args(format_csv_args)
         output_string = create_output_string(args)
 
-        obtained_header = output_string.split("\n", 1)[0]
+        obtained_header = output_string.splitlines()[0]
         expected_header = '"Name","Version","License","Author"'
         self.assertEqual(obtained_header, expected_header)
 
