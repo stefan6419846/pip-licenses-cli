@@ -131,21 +131,25 @@ When executed with the `--format=html` option, you can output list in HTML table
 ```bash
 (venv) $ pip-licenses --format=html
 <table>
-    <tr>
-        <th>Name</th>
-        <th>Version</th>
-        <th>License</th>
-    </tr>
-    <tr>
-        <td>Django</td>
-        <td>2.0.2</td>
-        <td>BSD</td>
-    </tr>
-    <tr>
-        <td>pytz</td>
-        <td>2017.3</td>
-        <td>MIT</td>
-    </tr>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Version</th>
+            <th>License</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Django</td>
+            <td>2.0.2</td>
+            <td>BSD</td>
+        </tr>
+        <tr>
+            <td>pytz</td>
+            <td>2017.3</td>
+            <td>MIT</td>
+        </tr>
+    </tbody>
 </table>
 ```
 
